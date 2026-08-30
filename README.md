@@ -2,6 +2,10 @@
 
 Static project page for **RefRetouch: Personalized Image Retouching without Test-time Fine-tuning**, accepted at ECCV 2026.
 
+- [Project page](https://tememuruts.github.io/RefRetouch-Project-Page/)
+- [Paper](https://tememuruts.github.io/RefRetouch-Project-Page/refretouch-paper.pdf)
+- [Source code (to be released)](https://github.com/tememuruts/RefRetouch)
+
 ## Run locally
 
 ```bash

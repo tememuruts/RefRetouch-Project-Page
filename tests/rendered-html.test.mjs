@@ -11,7 +11,8 @@ test("exports a complete GitHub Pages site", async () => {
   assert.match(html, /ECCV 2026/);
   assert.match(html, /Personalized image retouching/i);
   assert.match(html, /refretouch-paper\.pdf/);
-  assert.match(html, /Retouching is subjective/);
+  assert.match(html, /image retouching is subjective/i);
+  assert.match(html, /github\.com\/tememuruts\/RefRetouch/);
   assert.match(html, /32\.42/);
   assert.match(html, /25\.27/);
   assert.match(html, /1\.72/);
